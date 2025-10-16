@@ -48,6 +48,8 @@ img {
 
 .search-section input {
     justify-self: start;
+    width: 80%;
+    height: 30px;
 
 .page-profile {
     grid-area: 2 / 1 / 3 / 2;
