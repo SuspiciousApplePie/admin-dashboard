@@ -28,6 +28,11 @@
 .header {
     background: red;
     grid-area: 1 / 2 / 2 / -1;
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: repeat(2, 1fr);
+    align-items: center;
+}
 }
 
 .sidebar {
