@@ -122,6 +122,15 @@ svg {
     justify-items: center;
 }
 
+.toolbar > * {
+    width: 70%;
+    padding: var(--padding-vr);
+    border-radius: 50px;
+    color: var(--white);
+    background: var(--main-color);
+    border-color: var(--main-color);
+}
+
 .sidebar {
     background: green;
     grid-row: 1 / -1;
