@@ -41,6 +41,12 @@ img {
     padding: var(--padding-vr) calc(var(--padding-hr) * 3);
 }
 
+.search-section {
+    display: grid;
+    grid-template-columns: 30px 1fr;
+}
+
+
 .page-profile {
     grid-area: 2 / 1 / 3 / 2;
     display: grid;
