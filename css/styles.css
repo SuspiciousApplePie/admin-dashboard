@@ -19,6 +19,9 @@
     --padding-hr: 1rem;
     --padding-vr: 0.5rem;
 }
+
+img {
+    border-radius: 50%;
 }
 
 .container {
