@@ -16,6 +16,7 @@
 
 .header {
     background: red;
+    grid-area: 1 / 2 / 2 / -1;
 }
 
 .sidebar {
