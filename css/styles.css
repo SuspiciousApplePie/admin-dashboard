@@ -26,7 +26,7 @@
 }
 
 .header {
-    background: red;
+    background: var(--white);
     grid-area: 1 / 2 / 2 / -1;
     display: grid;
     grid-template-columns: 2fr 1fr;
