@@ -6,6 +6,9 @@
     padding: 0;
     box-sizing: border-box;
 }
+    --icon-size: 1.5rem;
+    --avatar-sm: 1.8rem;
+    --avatar-md: 2rem;
 
 .container {
     display: grid;
