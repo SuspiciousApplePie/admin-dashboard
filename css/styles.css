@@ -66,6 +66,9 @@ svg {
     background: var(--gray);
     color: var(--main-color);
 }
+
+.search-section input:focus {
+    outline: 1px solid var(--main-color);
 }
 
 .search-section label {
