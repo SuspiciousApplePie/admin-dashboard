@@ -28,6 +28,10 @@ img {
     border-radius: 50%;
 }
 
+svg {
+    fill: #9966cc;
+}
+
 .container {
     display: grid;
     height: 100vh;
