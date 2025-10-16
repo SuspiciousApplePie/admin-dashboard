@@ -115,6 +115,13 @@ svg {
     width: var(--icon-size);
 }
 
+.toolbar {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: var(--padding-vr);
+    justify-items: center;
+}
+
 .sidebar {
     background: green;
     grid-row: 1 / -1;
