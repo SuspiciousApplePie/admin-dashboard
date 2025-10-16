@@ -6,6 +6,10 @@
     padding: 0;
     box-sizing: border-box;
 }
+    --main-color: #9966cc;
+    --accent-color: #e8cee4;
+    --gray: #d3d3d3;
+    --white: #f1f2f3;
     --icon-size: 1.5rem;
     --avatar-sm: 1.8rem;
     --avatar-md: 2rem;
