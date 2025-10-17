@@ -140,9 +140,11 @@ svg {
     color: white;
 }
 
-.sidebar .logo > svg {
+.sidebar svg {
     fill: var(--white);
     stroke: var(--white);
+}
+
     height: var(--avatar-md);
     width: var(--avatar-md);
 }
