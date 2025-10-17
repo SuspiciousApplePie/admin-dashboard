@@ -165,6 +165,17 @@ svg {
     list-style-type: none;
 }
 
+.menu-wrapper .menu-btn {
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: start;
+    align-items: center;
+    padding-left: var(--padding-hr);
+    gap: calc(var(--padding-hr) - 10px);
+    font-size: var(--font-size-xs);
+    font-weight: 1000;
+}
+
 .main-content {
     background: blue;
 }
