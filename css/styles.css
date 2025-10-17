@@ -215,6 +215,9 @@ svg {
 .card .card-tools {
     justify-self: end;
     align-self: end;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    column-gap: 8px;
 }
 
 .card svg {
