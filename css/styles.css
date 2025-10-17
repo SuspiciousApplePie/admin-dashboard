@@ -160,6 +160,11 @@ svg {
     font-size: var(--font-size-sm);
 }
 
+.sidebar .menu-wrapper {
+    display: grid;
+    list-style-type: none;
+}
+
 .main-content {
     background: blue;
 }
