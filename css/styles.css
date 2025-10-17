@@ -207,6 +207,7 @@ svg {
     border-left: 10px solid var(--accent-color);
     border-radius: 10px;
     background-color: var(--white);
+    padding: var(--padding-hr);
 }
 
 .card svg {
