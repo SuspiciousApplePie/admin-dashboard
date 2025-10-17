@@ -146,6 +146,18 @@ svg {
     height: var(--avatar-md);
     width: var(--avatar-md);
 }
+
+.sidebar > .logo {
+    background-color: #e8cee4;
+    display: grid;
+    grid-auto-flow: column;
+    justify-content: center;
+    justify-items: center;
+    align-items: center;
+    gap: var(--padding-hr);
+    font-size: var(--font-size-sm);
+}
+
 .main-content {
     background: blue;
 }
