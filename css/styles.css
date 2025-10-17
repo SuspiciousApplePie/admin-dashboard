@@ -34,7 +34,7 @@ svg {
 
 .container {
     display: grid;
-    height: 100vh;
+    height: 120vh;
     grid-template-columns: 1fr 4fr;
     grid-template-rows: 1fr 4fr;
     font-family: Arial, Helvetica, sans-serif;
@@ -156,7 +156,7 @@ svg {
     padding-left: var(--padding-hr);
     justify-content: start;
     align-items: center;
-    gap: var(--padding-hr);
+    gap: calc(var(--padding-hr) - 10px);
     font-size: var(--font-size-sm);
 }
 
