@@ -145,6 +145,7 @@ svg {
     stroke: var(--white);
 }
 
+.sidebar .logo > svg {
     height: var(--avatar-md);
     width: var(--avatar-md);
 }
