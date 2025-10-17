@@ -134,6 +134,9 @@ svg {
 .sidebar {
     background: green;
     grid-row: 1 / -1;
+    display: grid;
+    grid-template-rows: 1fr 3fr 3fr;
+    gap: var(--padding-hr);
 }
 
 .main-content {
