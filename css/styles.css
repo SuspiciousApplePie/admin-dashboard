@@ -97,7 +97,7 @@ svg {
     grid-auto-flow: column;
     justify-content: end;
     align-items: center;
-    column-gap: calc(var(--padding-hr) * 2);
+    column-gap: var(--padding-hr);
     padding-right: var(--padding-hr);
 }
 
