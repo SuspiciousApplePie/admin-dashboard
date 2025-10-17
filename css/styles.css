@@ -176,6 +176,11 @@ svg {
     font-weight: 1000;
 }
 
+.sidebar > .menu-wrapper:nth-of-type(1) {
+    grid-template-rows: repeat(6, 1fr);
+}
+
+
 .main-content {
     background: blue;
 }
