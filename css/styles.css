@@ -226,4 +226,18 @@ svg {
     width: var(--icon-size);
     border: unset;
 }
+.main-content .announcement {
+    display: grid;
+    grid-template-rows: var(--font-size-md) 1fr;
+    padding: var(--padding-hr) calc(var(--padding-vr) + 10px);
+}
+
+.announcement .card.non-feed {
+    grid-template-rows: repeat(3, 1fr);
+    row-gap: 10px;
+    border: none;
+}
+
+.main-content .trending {
+    background-color: blue;
 }
