@@ -98,7 +98,7 @@ svg {
     justify-content: end;
     align-items: center;
     column-gap: calc(var(--padding-hr) * 2);
-    padding-right: calc(var(--padding-hr) * 4);
+    padding-right: var(--padding-hr);
 }
 
 .user-profile h1 {
