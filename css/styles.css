@@ -180,6 +180,10 @@ svg {
     grid-template-rows: repeat(6, 1fr);
 }
 
+.menu-wrapper svg {
+    width: var(--icon-size);
+    height: var(--icon-size);
+}
 
 .main-content {
     background: blue;
