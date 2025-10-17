@@ -208,4 +208,11 @@ svg {
     border-radius: 10px;
     background-color: var(--white);
 }
+
+.card svg {
+    fill: var(--main-color);
+    height: var(--icon-size);
+    width: var(--icon-size);
+    border: unset;
+}
 }
