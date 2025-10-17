@@ -163,6 +163,7 @@ svg {
 .sidebar .menu-wrapper {
     display: grid;
     list-style-type: none;
+    grid-template-rows: repeat(6, 1fr);
 }
 
 .menu-wrapper .menu-btn {
@@ -174,10 +175,6 @@ svg {
     gap: calc(var(--padding-hr) - 10px);
     font-size: var(--font-size-xs);
     font-weight: 1000;
-}
-
-.sidebar > .menu-wrapper:nth-of-type(1) {
-    grid-template-rows: repeat(6, 1fr);
 }
 
 .menu-wrapper svg {
