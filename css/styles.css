@@ -226,18 +226,23 @@ svg {
     width: var(--icon-size);
     border: unset;
 }
-.main-content .announcement {
+.main-content .announcement,
+.main-content .trending {
     display: grid;
     grid-template-rows: var(--font-size-md) 1fr;
     padding: var(--padding-hr) calc(var(--padding-vr) + 10px);
+
 }
 
-.announcement .card.non-feed {
+.announcement .card.non-feed,
+.trending .card.non-feed {
     grid-template-rows: repeat(3, 1fr);
     row-gap: 10px;
     border: none;
 }
 
-.main-content .trending {
-    background-color: blue;
+.trending .card.non-feed {
+    grid-template-columns: 1fr 3fr;
+    justify-items: start;
+    align-items: center;
 }
