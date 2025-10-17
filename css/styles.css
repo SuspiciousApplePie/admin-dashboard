@@ -151,11 +151,10 @@ svg {
 }
 
 .sidebar > .logo {
-    background-color: #e8cee4;
     display: grid;
     grid-auto-flow: column;
-    justify-content: center;
-    justify-items: center;
+    padding-left: var(--padding-hr);
+    justify-content: start;
     align-items: center;
     gap: var(--padding-hr);
     font-size: var(--font-size-sm);
