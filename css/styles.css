@@ -208,6 +208,13 @@ svg {
     border-radius: 10px;
     background-color: var(--white);
     padding: var(--padding-hr);
+    display: grid;
+    grid-template-rows: repeat(2, 1fr);
+}
+
+.card .card-tools {
+    justify-self: end;
+    align-self: end;
 }
 
 .card svg {
