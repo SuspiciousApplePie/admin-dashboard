@@ -132,7 +132,7 @@ svg {
 }
 
 .sidebar {
-    background: green;
+    background: var(--main-color);
     grid-row: 1 / -1;
     display: grid;
     grid-template-rows: 1fr 3fr 3fr;
