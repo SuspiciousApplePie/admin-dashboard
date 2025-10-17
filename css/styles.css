@@ -195,4 +195,11 @@ svg {
     display: grid;
     grid-template-rows: var(--font-size-md) 1fr;
 }
+
+.main-content .feed-wrapper {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-template-rows: repeat(3, 1fr);
+    gap: var(--padding-hr);
+}
 }
