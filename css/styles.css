@@ -190,6 +190,10 @@ svg {
     grid-template-rows: repeat(2, 1fr);
 }
 
+.main-content h1 {
+    font-size: var(--font-size-sm);
+}
+
 .main-content .feed {
     grid-row: 1 / -1;
     padding: var(--padding-hr) calc(var(--padding-vr) + 10px);
