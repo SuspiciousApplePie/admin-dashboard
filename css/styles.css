@@ -142,6 +142,10 @@ svg {
     color: var(--white);
 }
 
+.sidebar h1 {
+    font-size: var(--font-size-md);
+}
+
 .sidebar svg {
     fill: var(--white);
     stroke: var(--white);
