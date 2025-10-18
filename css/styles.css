@@ -214,6 +214,10 @@ svg {
     box-shadow: 3px 3px 3px #3333334D;
 }
 
+.card h1 {
+    font-size: var(--font-size-xs);
+}
+
 .card .card-tools {
     justify-self: end;
     align-self: end;
